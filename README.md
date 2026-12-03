@@ -2,6 +2,7 @@
 
 ## Brief Description
 A catalogue app built with Node.js, Express, and SQLite for managing a movie collection; supports CRUD operations and haas a title-based search function.
+**Remember to run 'npm install' in the terminal before running for the first time!!!**
 
 ## Technologies Used
 * **Runtime:** Node.js 
