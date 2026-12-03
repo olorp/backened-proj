@@ -12,7 +12,7 @@ A catalogue app built with Node.js, Express, and SQLite for managing a movie col
 * **SQLite** (stored locally at './config/movies.db')
 
 ## Database Structure / Main Data Model
-**Table:** 'movies'
+* **Table:** 'movies'
 
 {AI used for table graphics}
 | Column | Type | Constraints | Description |
